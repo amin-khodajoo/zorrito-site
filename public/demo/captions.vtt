@@ -1,0 +1,22 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Start with a blank request in the Example API workspace.
+
+00:00:06.000 --> 00:00:16.000
+Choose GET. Enter {{baseUrl}}/api/status, then select Send.
+
+00:00:16.000 --> 00:00:27.000
+The Response tab shows the JSON body, status, response time and size.
+
+00:00:27.000 --> 00:00:37.000
+Open Headers to find Content-Type, Cache-Control and X-Environment.
+
+00:00:37.000 --> 00:00:50.000
+Name the request, choose Service checks and select Save.
+
+00:00:50.000 --> 00:00:57.000
+Select Staging. Its baseUrl value is used the next time this request runs.
+
+00:00:57.000 --> 00:01:07.000
+Send again. The response now says staging, using the same request URL.
