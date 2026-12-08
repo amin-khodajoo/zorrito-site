@@ -2,7 +2,7 @@
   "name": "zorrito-site",
   "version": "2.0.1",
   "private": true,
-  "scripts": { "dev": "next dev --webpack", "build": "next build --webpack", "start": "next start", "typecheck": "tsc --noEmit" },
+  "scripts": { "dev": "next dev --webpack", "build": "next build --webpack", "typecheck": "tsc --noEmit" },
   "engines": { "node": "24.x" },
   "dependencies": { "next": "16.5.1", "react": "19.2.7", "react-dom": "19.2.7", "lucide-react": "^0.544.0" },
   "devDependencies": { "@tailwindcss/postcss": "^4.3.0", "tailwindcss": "^4.3.0", "typescript": "^5.9.3", "@types/node": "^24", "@types/react": "^19", "@types/react-dom": "^19" }

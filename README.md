@@ -12,4 +12,4 @@ npm run dev
 npm run build
 ```
 
-The Vercel project uses the Next.js preset with the repository root as its deployment directory. Download links are tied to the version shown on the page.
+The build produces a static site in `out/`. GitHub Actions deploys that directory to GitHub Pages when `main` changes. Download links are tied to the version shown on the page.

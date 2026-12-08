@@ -1,5 +1,6 @@
 import { Apple, ArrowDownToLine, Braces, CodeXml, Film, FolderOpen, Github, Layers, Laptop, Terminal } from "lucide-react";
 import Image from "next/image";
+import { sitePath } from "./site-path";
 
 const repo = "https://github.com/amin-khodajoo/zorrito-site";
 const release = repo + "/releases/tag/v2.0.1";
@@ -26,7 +27,7 @@ const features = [
 const protocols = ["HTTP", "GraphQL", "gRPC", "SOAP", "WebSocket", "SSE"];
 
 function Brand() {
-  return <a className="brand" href="#" aria-label="Zorrito home"><Image src="/zorrito.png" alt="" width={35} height={35} />Zorrito</a>;
+  return <a className="brand" href="#" aria-label="Zorrito home"><Image src={sitePath("/zorrito.png")} alt="" width={35} height={35} />Zorrito</a>;
 }
 
 export default function Home() {
@@ -48,7 +49,7 @@ export default function Home() {
           </div>
           <figure className="app-window">
             <div className="frame-bar"><span className="dots" aria-hidden="true"><i /><i /><i /></span><span>zorrito / request workspace</span><Terminal size={15} aria-hidden="true" /></div>
-            <Image className="screenshot" src="/request-workspace.png" alt="Zorrito request workspace with a GET request and JSON response" width={1280} height={820} preload />
+            <Image className="screenshot" src={sitePath("/request-workspace.png")} alt="Zorrito request workspace with a GET request and JSON response" width={1280} height={820} preload />
             <figcaption className="frame-foot"><span><span className="ok-dot" /> 200 OK</span><span>RESPONSE BODY · JSON</span></figcaption>
           </figure>
         </div></section>
@@ -59,10 +60,10 @@ export default function Home() {
         <section className="wrap section" id="demo">
           <div className="section-heading"><p className="eyebrow"><span aria-hidden="true">~/</span> WALKTHROUGH</p><h2>See Zorrito in action.</h2><p>Send your first request, read the response, and save it for later.</p></div>
           <div className="demo-grid">
-            <div className="player"><video controls playsInline preload="none" poster="/demo/poster.png" aria-label="Zorrito 2.0.1 walkthrough">
-              <source src="/demo/zorrito-demo.mp4" type="video/mp4" />
-              <track kind="captions" src="/demo/captions.vtt" srcLang="en" label="English" default />
-              <a href="/demo/zorrito-demo.mp4">Download the walkthrough</a>
+            <div className="player"><video controls playsInline preload="none" poster={sitePath("/demo/poster.png")} aria-label="Zorrito 2.0.1 walkthrough">
+              <source src={sitePath("/demo/zorrito-demo.mp4")} type="video/mp4" />
+              <track kind="captions" src={sitePath("/demo/captions.vtt")} srcLang="en" label="English" default />
+              <a href={sitePath("/demo/zorrito-demo.mp4")}>Download the walkthrough</a>
             </video></div>
             <div className="features">{features.map(({ title, Icon, text }) => <article key={title}><Icon size={20} aria-hidden="true" /><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
           </div>
